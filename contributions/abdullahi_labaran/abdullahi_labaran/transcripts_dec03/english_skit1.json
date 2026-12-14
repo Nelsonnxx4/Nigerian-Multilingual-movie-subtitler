@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 6.85,
+    "lang": "en",
+    "text": "bro, please can you stop by at Landmark and help me buy food?",
+    "source_text": "bro, please can you stop buying alarma can help me buy food?"
+  },
+  {
+    "id": 2,
+    "start": 8.15,
+    "end": 15.05,
+    "lang": "en",
+    "text": "osanobua, ivie is it everyday that goes by that i have to buy you something.it is like your husband is going to come back this christmas, because i am tired.",
+    "source_text": "if a zfedida goes by that i will have to buy it sometime later.it is like the husband is going to hands come back this christmas because its not that ideal."
+  },
+  {
+    "id": 3,
+    "start": 15.65,
+    "end": 22.65,
+    "lang": "en",
+    "text": "Aww, but i already promised i will name the child after you now. what will i do with the naming, oya what are you craving for?, speak up before i change my mind",
+    "source_text": "but i really promised to name the child after you now."
+  },
+  {
+    "id": 4,
+    "start": 24.65,
+    "end": 32.65,
+    "lang": "en",
+    "text": "i want spicy smoky jollof rice, the one that tastes like it almost caught fire.",
+    "source_text": "i want spicy smoky jollof rice, the one that tastes like a homeless fortifier."
+  },
+  {
+    "id": 5,
+    "start": 33.55,
+    "end": 39.45,
+    "lang": "en",
+    "text": "smoky jollof, the type that tasted like the pot almost caught fire?.",
+    "source_text": "smoky jollof, the time that tasted like the port almost caught fire."
+  },
+  {
+    "id": 6,
+    "start": 41.05,
+    "end": 50.05,
+    "lang": "en",
+    "text": "nothing more nothing less.it is well no problem i have heard you.",
+    "source_text": "nothing more nothing less.80's well no problem i agree."
+  },
+  {
+    "id": 7,
+    "start": 50.75,
+    "end": 57.05,
+    "lang": "en",
+    "text": "thank you! i love you! it is not me you love ooh. it's your smoky jollof.",
+    "source_text": "thank you! i love you! please don't make yoruba. it's your smoky jollof."
+  },
+  {
+    "id": 8,
+    "start": 57.55,
+    "end": 71.05,
+    "lang": "en",
+    "text": "all right bye!i should probably get that.",
+    "source_text": "all right bye!i should probably get that."
+  },
+  {
+    "id": 9,
+    "start": 72.65,
+    "end": 84.45,
+    "lang": "en",
+    "text": "no, it's my brother, i will just call him back.and if it's an emergency?you can take your call, i am not the type of client that want total silence throughout a trip.",
+    "source_text": "no, it's my brother, i will just call him back.and if it's an emergency?you can take a call, i am not the type of woman i am still silent."
+  }
+]
