@@ -1,0 +1,9 @@
+# Subgroup A (Asher + Eric) runtime deps. Pin in Colab; FFmpeg via apt.
+# system: apt-get install -y ffmpeg
+yt-dlp
+torch
+transformers
+librosa
+soundfile
+silero-vad[codec]
+huggingface_hub

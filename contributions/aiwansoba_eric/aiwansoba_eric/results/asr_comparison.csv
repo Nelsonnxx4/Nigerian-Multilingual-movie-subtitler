@@ -1,0 +1,7 @@
+model,language,WER,CER,segments,seconds
+NCAIR,en,40.0%,34.6%,9,10.7
+NaijaVox-V1,en,49.7%,34.0%,11,14.4
+NCAIR,ha,65.0%,35.7%,16,22.4
+NaijaVox-V1,ha,85.2%,43.3%,13,32.8
+NCAIR,yo,no reference,no reference,14,16.1
+NaijaVox-V1,yo,no reference,no reference,12,24.6
