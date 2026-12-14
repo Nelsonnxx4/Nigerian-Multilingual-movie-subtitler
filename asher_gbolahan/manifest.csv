@@ -1,0 +1,4 @@
+file,language,type,source_url,duration_s,notes
+audio/english_skit1.wav,en,skit,https://www.youtube.com/watch?v=D-eZz0IKrFk,88,English clip used by the project (has English captions burned into the video); Abdullahi's corrected transcript exists
+audio/hausa_skit1.wav,ha,skit,https://www.youtube.com/watch?v=RFhISoJmdQA,128,Hausa clip used by the project; Abdullahi's corrected transcript and English translation exist
+audio/yoruba_clip1.wav,yo,interview,https://www.youtube.com/watch?v=zQatWBVXK3U,90,"Chief Olafemi Ayinla Makinde, BBC News Yoruba"
