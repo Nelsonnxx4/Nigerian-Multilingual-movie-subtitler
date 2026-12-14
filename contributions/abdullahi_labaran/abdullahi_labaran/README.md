@@ -2,7 +2,7 @@
 
 **Role:** Subgroup B (reference data)
 
-Corrected the ASR transcripts by hand and wrote the reference translations used to score the system. Also made the glossary, the test lines and the style guide.
+Corrected the ASR transcripts and wrote the reference translations used to score the system. Also made the glossary, the test lines and the style guide.
 
 ## Files
 
