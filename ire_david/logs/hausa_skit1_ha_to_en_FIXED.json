@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "start": 0.85,
+    "end": 9.75,
+    "lang": "en",
+    "text": "I'm so tired of this guy, he's always leaving me here for an hour or more, my mother is also waiting for him and I'm getting impatient, what kind of man is this? And I'm also tired of it because of Allah.",
+    "orig_text": "wallahi na gaji da gayan nan, kulu sai ya bar ni a nan awa daya awa nawa inna zawna ina jiranci, wani irin mutum neh wannan nima na gaji da shi don allah.",
+    "flag": ""
+  },
+  {
+    "id": 2,
+    "start": 10.35,
+    "end": 13.14,
+    "lang": "en",
+    "text": "Where are you? Please come soon!",
+    "orig_text": "gawnda yayi ya zo don Allah!",
+    "flag": ""
+  },
+  {
+    "id": 3,
+    "start": 13.14,
+    "end": 23.95,
+    "lang": "en",
+    "text": "Hey, see me here, Fatima is here too, sorry that I didn't get to you first, I was busy with work, you know how things can be good and then suddenly bad.",
+    "orig_text": "yo gani nazo, fatima na wa, haba, kiyi hakuri, kin gane, sabida aikin neh, abin da ya sa ban zo da sauri ba, kin san kin yimin kyau da yawa.",
+    "flag": ""
+  },
+  {
+    "id": 4,
+    "start": 24.45,
+    "end": 37.19,
+    "lang": "en",
+    "text": "my dear, I'll ruin you with money, not money, but money, really, you will sell me an iPhone, all my friends have it except me.",
+    "orig_text": "yowa masoyi na,zan lalata ki da kudi fa ba kudi ba, mai duniyar, kudi ne, da gaske, zaka sayar min iphone,kawaye nah duka suna da shi sai dai ni.",
+    "flag": ""
+  },
+  {
+    "id": 5,
+    "start": 37.19,
+    "end": 41.95,
+    "lang": "en",
+    "text": "don't worry, I'm coming back from a trip, I'll bring lots of cash to buy you an iPhone 15.",
+    "orig_text": "kada ki damu,ina dawo daga tafiya zan sayar miki iphone,ƴzan sayar miki iphone 15.",
+    "flag": ""
+  },
+  {
+    "id": 6,
+    "start": 41.85,
+    "end": 54.15,
+    "lang": "en",
+    "text": "When I go on a trip, I will come back with lots of money to buy something for you. What would you like? Tell me how you want it. Don't worry. Where are the ladies? Bring malt, bring one malt.",
+    "orig_text": "idan naje tafiya na dawo zan zo da kudi da yawa in sayar miki kome kina so.na yadda da kai.ba damu wa.ina matan nan? madam ki kawo mun malt, kawo malt guda daya?",
+    "flag": ""
+  },
+  {
+    "id": 7,
+    "start": 54.65,
+    "end": 65.75,
+    "lang": "en",
+    "text": "Fatima, how much are you selling me? I want to buy from you, madam.",
+    "orig_text": "fatima nawa, sa'a ki na haske fah, wolai ina son ki, in ba ke ba sai rijia, kin yi min kyau wallai, in ba ke ba sai rijia.",
+    "flag": ""
+  },
+  {
+    "id": 8,
+    "start": 66.15,
+    "end": 68.24,
+    "lang": "en",
+    "text": "Kostomai ya kashe ni, lafiya lau, amaryia, ina so in yi wasa da shi, very fine, ba damuwa.",
+    "orig_text": "kostomai ya kasuwa, lafiya lau, amariya, wanan nawa i no dey use am play, very very fine, ba damuwa.",
+    "flag": "untranslated"
+  },
+  {
+    "id": 9,
+    "start": 68.24,
+    "end": 79.95,
+    "lang": "en",
+    "text": "You're always telling me, baby, bring my malt here",
+    "orig_text": "kullun kana ce min baby, bring my malt here",
+    "flag": ""
+  },
+  {
+    "id": 10,
+    "start": 80.85,
+    "end": 88.75,
+    "lang": "en",
+    "text": "Fatima, don't worry, I will take care of everything, you understand me, right? Let me finish drinking this malt here, then I'll come to Jos and be with you.",
+    "orig_text": "fatima karki damu, ni na sallameta komai da komai, kin gane koh, bari na gama shan malt din nan, sabida nace miki zan yi tafiya zuwa jos.",
+    "flag": ""
+  },
+  {
+    "id": 11,
+    "start": 90.05,
+    "end": 92.61,
+    "lang": "en",
+    "text": "Hmm, the women of Jos will just take us away.",
+    "orig_text": "hmm baɗai matan jos za su kwace mun kai ba!",
+    "flag": ""
+  },
+  {
+    "id": 12,
+    "start": 92.61,
+    "end": 100.17,
+    "lang": "en",
+    "text": "Don't worry, Amarya is working for me at Jos, so I'll come back and buy everything from you, okay?",
+    "orig_text": "karki damu kace amaryan aiki ne yana zuwa dani jos, sai munje in dawo zan sayar miki komai da komai, kinji ko?",
+    "flag": ""
+  },
+  {
+    "id": 13,
+    "start": 100.17,
+    "end": 100.81,
+    "lang": "en",
+    "text": "Really.",
+    "orig_text": "da gaske.",
+    "flag": ""
+  },
+  {
+    "id": 14,
+    "start": 100.81,
+    "end": 101.45,
+    "lang": "en",
+    "text": "Really.",
+    "orig_text": "da gaske.",
+    "flag": ""
+  },
+  {
+    "id": 15,
+    "start": 103.25,
+    "end": 111.15,
+    "lang": "en",
+    "text": "Yes, the women of Jos will just take us away. No, it's not that I'm worried, it's only you who are in this world.",
+    "orig_text": "kadda matan jis dai su kwace mun kai. a'a, ba damuwa ke kadai neh, ke kadai ne a duniyar. in ba ke ba sai rijiya.",
+    "flag": ""
+  },
+  {
+    "id": 16,
+    "start": 112.55,
+    "end": 121.95,
+    "lang": "en",
+    "text": "Let me go and come back, I'm going there now.",
+    "orig_text": "Bari in je in dawo, in je can koh.",
+    "flag": ""
+  },
+  {
+    "id": 17,
+    "start": 122.65,
+    "end": 127.85,
+    "lang": "en",
+    "text": "I thank you, O Lord my God, for you have made me very good and your love endures forever.",
+    "orig_text": "Allah nawa na gode ka ban saurayi mai kyau kuma mai kudi.",
+    "flag": ""
+  }
+]

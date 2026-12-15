@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 6.25,
+    "lang": "en",
+    "text": "The name I chose is Ola.",
+    "orig_text": "orúkọ tí mi ní ola fẹ́ ni àìlà mákidé.",
+    "flag": ""
+  },
+  {
+    "id": 2,
+    "start": 7.15,
+    "end": 12.55,
+    "lang": "en",
+    "text": "I am a village police officer.",
+    "orig_text": "tí mo jẹ́ ọlọ́fìí onífáà ìlú ẹgbà pátá",
+    "flag": ""
+  },
+  {
+    "id": 3,
+    "start": 13.75,
+    "end": 14.73,
+    "lang": "en",
+    "text": "I have no children.",
+    "orig_text": "tí ní tukọ.",
+    "flag": ""
+  },
+  {
+    "id": 4,
+    "start": 14.73,
+    "end": 18.75,
+    "lang": "en",
+    "text": "I was appointed to this position by the king.",
+    "orig_text": "ẹjọ kìnnìkan tí ẹ yàn láyòó nínú ìṣẹ̀ṣe bàbá.",
+    "flag": ""
+  },
+  {
+    "id": 5,
+    "start": 18.75,
+    "end": 22.15,
+    "lang": "en",
+    "text": "I was chosen for this role because of my experience.",
+    "orig_text": "òun tí mo yàn láyòó nínú ìṣẹ̀ṣe ó pọ̀.",
+    "flag": ""
+  },
+  {
+    "id": 6,
+    "start": 23.25,
+    "end": 31.65,
+    "lang": "en",
+    "text": "I chose this role because of my experience in the king's service.",
+    "orig_text": "mo yan iṣẹ̀ṣe láti orí iṣẹ̀ṣe títí dé èékúnná iṣẹ̀ṣe onímọ̀ yanláyò",
+    "flag": ""
+  },
+  {
+    "id": 7,
+    "start": 32.25,
+    "end": 41.45,
+    "lang": "en",
+    "text": "From the beginning of my service, I have been in charge of the king's affairs.",
+    "orig_text": "látórí ifá tí ìṣẹ̀ṣẹ̀ tí bẹ̀rẹ̀, títí dé gbogbo oríṣà tó kú pátá, ó ní múyàn láàyò láti máa ṣe àkóso nípa ìṣẹ̀ṣẹ̀.",
+    "flag": ""
+  },
+  {
+    "id": 8,
+    "start": 41.75,
+    "end": 50.45,
+    "lang": "en",
+    "text": "I have been in charge of the king's affairs, his speech, and his conduct.",
+    "orig_text": "igbey ayé ìṣẹ̀ṣe ìfọwàsí nípa ìṣẹ̀ṣe, ìṣesí nípa ìṣẹ̀ṣe ìsọrọ nípa ìṣẹ̀ṣe",
+    "flag": "repetitive"
+  },
+  {
+    "id": 9,
+    "start": 50.85,
+    "end": 57.25,
+    "lang": "en",
+    "text": "I have been in charge of the king's affairs, his speech, and his conduct.",
+    "orig_text": "ìs̩e déédéé nípa ìs̩ès̩e gé̩gé̩ bí àwo̩n orís̩à bí wo̩n s̩e wá sáyé",
+    "flag": ""
+  },
+  {
+    "id": 10,
+    "start": 57.65,
+    "end": 63.25,
+    "lang": "en",
+    "text": "I have been in charge of the king's affairs, his speech, and his conduct.",
+    "orig_text": "láti orí ọrùnmí là láti wá tu ayé káyéle gún káyéle èó",
+    "flag": ""
+  },
+  {
+    "id": 11,
+    "start": 63.55,
+    "end": 69.65,
+    "lang": "en",
+    "text": "My father was a police officer in the king's service, he travelled the land.",
+    "orig_text": "babaláwo ni yín bàbá bẹ̀tì ẹ̀tún, níjẹ̀dì sọ́fún abẹ́ ìbẹ̀rẹ̀ rìn àjò iṣẹ́ awo.",
+    "flag": ""
+  },
+  {
+    "id": 12,
+    "start": 70.75,
+    "end": 77.05,
+    "lang": "en",
+    "text": "My father travelled the land as a police officer in the king's service, just as I am now.",
+    "orig_text": "ìbẹ̀rẹ̀ rin àjò iṣẹ́ àwọn mi gẹ́gẹ́ bíi bàbá tó bími ṣe bími nítorí pé ọmọ orí ìtẹ̀mí mi",
+    "flag": ""
+  },
+  {
+    "id": 13,
+    "start": 77.65,
+    "end": 84.05,
+    "lang": "en",
+    "text": "My father was a police officer in the king's service, and I am now a police officer.",
+    "orig_text": "bàbá tó bímì lọ́mọ bàbá làwò ni ó bímì nígbà tó bímì tán",
+    "flag": ""
+  },
+  {
+    "id": 14,
+    "start": 84.55,
+    "end": 89.75,
+    "lang": "en",
+    "text": "My father was a police officer in the king's service, and I am now a police officer.",
+    "orig_text": "ó dàkọ̀sẹ̀jàyé gẹ́gẹ́ bí orò ilé yorùbá",
+    "flag": ""
+  }
+]

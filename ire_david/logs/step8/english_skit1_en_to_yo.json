@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 6.85,
+    "lang": "yo",
+    "text": "Bro, jọwọ le duro ni Landmark ki o si ran mi lọwọ lati ra ounje?",
+    "orig_text": "bro, please can you stop by at Landmark and help me buy food?",
+    "flag": ""
+  },
+  {
+    "id": 2,
+    "start": 8.15,
+    "end": 15.05,
+    "lang": "yo",
+    "text": "Osanobua, IVie ni gbogbo ọjọ ti n lọ ti mo ni lati ra ọ nkan. O dabi pe ọkọ rẹ yoo pada ni Keresimesi yii, nitori mo ti rẹ mi.",
+    "orig_text": "osanobua, ivie is it everyday that goes by that i have to buy you something.it is like your husband is going to come back this christmas, because i am tired.",
+    "flag": ""
+  },
+  {
+    "id": 3,
+    "start": 15.65,
+    "end": 22.65,
+    "lang": "yo",
+    "text": "Aww, ṣugbọn mo ti ṣe ileri tẹlẹ pe emi yoo fun ọmọ naa orukọ lẹhin rẹ ni bayi. Kini emi yoo ṣe pẹlu orukọ naa, oya kini o fẹ fun? Sọ kí n tó yí ìpinnu mi padà.",
+    "orig_text": "Aww, but i already promised i will name the child after you now. what will i do with the naming, oya what are you craving for?, speak up before i change my mind",
+    "flag": ""
+  },
+  {
+    "id": 4,
+    "start": 24.65,
+    "end": 32.65,
+    "lang": "yo",
+    "text": "Mo fẹ́ oúnjẹ aláwọ̀ pupa tí ó rùn, irú tí ó dà bíi pé ó fẹ́ jẹ́ iná.",
+    "orig_text": "i want spicy smoky jollof rice, the one that tastes like it almost caught fire.",
+    "flag": ""
+  },
+  {
+    "id": 5,
+    "start": 33.55,
+    "end": 39.45,
+    "lang": "yo",
+    "text": "Oúnjẹ aláwọ̀ pupa tí ó rùn, irú tí ó dà bíi pé àwokòtò náà fẹ́ jẹ́ iná?",
+    "orig_text": "smoky jollof, the type that tasted like the pot almost caught fire?.",
+    "flag": ""
+  },
+  {
+    "id": 6,
+    "start": 41.05,
+    "end": 50.05,
+    "lang": "yo",
+    "text": "Kò sí ohun mìíràn, kò sí ohun tí ó kéré jù. Ó dáa, kò sí ìṣòro, mo ti gbọ́ ọ́.",
+    "orig_text": "nothing more nothing less.it is well no problem i have heard you.",
+    "flag": ""
+  },
+  {
+    "id": 7,
+    "start": 50.75,
+    "end": 57.05,
+    "lang": "yo",
+    "text": "O ṣeun! Mo nifẹ rẹ! Kii ṣe emi ti o nifẹ ooh. O nifẹ oúnjẹ aláwọ̀ pupa rẹ.",
+    "orig_text": "thank you! i love you! it is not me you love ooh. it's your smoky jollof.",
+    "flag": ""
+  },
+  {
+    "id": 8,
+    "start": 57.55,
+    "end": 71.05,
+    "lang": "yo",
+    "text": "Dara, o dabọ! Mo yẹ ki n gba iyẹn.",
+    "orig_text": "all right bye!i should probably get that.",
+    "flag": ""
+  },
+  {
+    "id": 9,
+    "start": 72.65,
+    "end": 84.45,
+    "lang": "yo",
+    "text": "Rara, o jẹ arakunrin mi, emi yoo kan pe e pada. Ati ti o ba jẹ pajawiri? O le gba ipe rẹ, emi kii ṣe iru onibara ti o fẹ ki o dakẹ ni gbogbo irin-ajo.",
+    "orig_text": "no, it's my brother, i will just call him back.and if it's an emergency?you can take your call, i am not the type of client that want total silence throughout a trip.",
+    "flag": ""
+  }
+]

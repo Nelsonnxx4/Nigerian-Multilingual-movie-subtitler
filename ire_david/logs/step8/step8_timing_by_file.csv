@@ -1,0 +1,13 @@
+batch_size,file,pair,segments,audio_s,total_s,s_per_line,s_per_audio_s,avg_s_per_batch,slowest_batch_s,retried,fallback_lines,cut_off,unchanged_lines,flagged_lines
+5,english_skit1.json,en->yo,9,84.5,14.6,1.62,0.173,7.31,8.14,0,0,0,0,0
+5,yoruba_clip1.json,yo->en,14,89.8,12.0,0.86,0.134,4.01,6.05,0,0,0,0,1
+5,hausa_skit1.json,ha->en,17,127.8,55.9,3.29,0.437,9.31,38.73,1,0,1,0,1
+5,hausa_skit1.json,ha->yo,17,127.8,128.4,7.55,1.004,16.05,38.46,2,5,4,9,1
+10,english_skit1.json,en->yo,9,84.5,14.5,1.61,0.172,14.53,14.53,0,0,0,0,0
+10,yoruba_clip1.json,yo->en,14,89.8,8.9,0.63,0.099,4.44,5.48,0,0,0,0,1
+10,hausa_skit1.json,ha->en,17,127.8,20.6,1.21,0.161,10.29,16.16,0,0,0,9,1
+10,hausa_skit1.json,ha->yo,17,127.8,161.2,9.48,1.261,40.3,79.44,1,10,3,16,1
+15,english_skit1.json,en->yo,9,84.5,14.8,1.64,0.175,14.77,14.77,0,0,0,0,0
+15,yoruba_clip1.json,yo->en,14,89.8,8.8,0.63,0.099,8.84,8.84,0,0,0,0,1
+15,hausa_skit1.json,ha->en,17,127.8,21.7,1.28,0.17,10.84,20.48,0,0,0,14,1
+15,hausa_skit1.json,ha->yo,17,127.8,186.3,10.96,1.457,46.59,102.26,1,7,2,7,1

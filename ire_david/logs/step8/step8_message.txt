@@ -1,0 +1,7 @@
+N-ATLaS timing (Colab T4, 4-bit Q4_K_M model)
+Batch size chosen: 5 lines (tried 5, 10, 15; the fastest size with no fallback lines and no cut-offs)
+Estimated total for one 5-minute clip: about 147 seconds (0.491 s of processing per second of audio)
+Measured on real skits from Subgroup A: en->yo 15 s for 84 s of audio; yo->en 12 s for 90 s of audio; ha->en 56 s for 128 s of audio; ha->yo 128 s for 128 s of audio
+At this size: 3 retried batches, 5 lines kept as original text, 5 cut-off replies
+translate_stream (yo->en): first subtitle after 2.2 s, then 0.12 s per audio second (keeps ahead of playback: yes)
+The 5-minute figure scales the measured time by audio length, so it is an estimate, and it depends on the language pair (see the per-pair times above).

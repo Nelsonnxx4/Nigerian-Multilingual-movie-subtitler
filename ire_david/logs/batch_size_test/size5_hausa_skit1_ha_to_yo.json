@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "start": 0.85,
+    "end": 9.75,
+    "lang": "yo",
+    "text": "wallahi na gaji da gayan nan, kulu sai ya bar ni a nan awa daya awa nawa inna zawna ina jiranci, wani irin mutum neh wannan nima na gaji da shi don allah.",
+    "orig_text": "wallahi na gaji da gayan nan, kulu sai ya bar ni a nan awa daya awa nawa inna zawna ina jiranci, wani irin mutum neh wannan nima na gaji da shi don allah.",
+    "flag": ""
+  },
+  {
+    "id": 2,
+    "start": 10.35,
+    "end": 13.14,
+    "lang": "yo",
+    "text": "gawnda yayi ya zo don Allah!",
+    "orig_text": "gawnda yayi ya zo don Allah!",
+    "flag": ""
+  },
+  {
+    "id": 3,
+    "start": 13.14,
+    "end": 23.95,
+    "lang": "yo",
+    "text": "yo gani nazo, fatima na wa, haba, kiyi hakuri, kin gane, sabida aikin neh, abin da ya sa ban zo da sauri ba, kin san kin yimin kyau da yawa.",
+    "orig_text": "yo gani nazo, fatima na wa, haba, kiyi hakuri, kin gane, sabida aikin neh, abin da ya sa ban zo da sauri ba, kin san kin yimin kyau da yawa.",
+    "flag": ""
+  },
+  {
+    "id": 4,
+    "start": 24.45,
+    "end": 37.19,
+    "lang": "yo",
+    "text": "yowa masoyi na, zan lalata ki da kudi fa ba kudi ba, mai duniyar, kudi ne, da gaske, zaka sayar min iphone, kawaye nah duka suna da shi sai dai ni.",
+    "orig_text": "yowa masoyi na,zan lalata ki da kudi fa ba kudi ba, mai duniyar, kudi ne, da gaske, zaka sayar min iphone,kawaye nah duka suna da shi sai dai ni.",
+    "flag": ""
+  },
+  {
+    "id": 5,
+    "start": 37.19,
+    "end": 41.95,
+    "lang": "yo",
+    "text": "kada ki damu, ina dawo daga tafiya zan sayar miki iphone, ƴzan sayar miki iphone 15.",
+    "orig_text": "kada ki damu,ina dawo daga tafiya zan sayar miki iphone,ƴzan sayar miki iphone 15.",
+    "flag": ""
+  },
+  {
+    "id": 6,
+    "start": 41.85,
+    "end": 54.15,
+    "lang": "yo",
+    "text": "Idan mo ba tafiya ba, zan dawo da kudi da yawa in sayar miki kome kina so. Na yadda da kai. Ba damuwa wa. Ina matan nan? Madam, kawo malt, kawo malt guda daya?",
+    "orig_text": "idan naje tafiya na dawo zan zo da kudi da yawa in sayar miki kome kina so.na yadda da kai.ba damu wa.ina matan nan? madam ki kawo mun malt, kawo malt guda daya?",
+    "flag": ""
+  },
+  {
+    "id": 7,
+    "start": 54.65,
+    "end": 65.75,
+    "lang": "yo",
+    "text": "Fatima nawa, sa'a ki na haske fah, wolai ina son ki, in ba ke ba sai rijia, kin yi min kyau wallai, in ba ke ba sai rijia.",
+    "orig_text": "fatima nawa, sa'a ki na haske fah, wolai ina son ki, in ba ke ba sai rijia, kin yi min kyau wallai, in ba ke ba sai rijia.",
+    "flag": ""
+  },
+  {
+    "id": 8,
+    "start": 66.15,
+    "end": 68.24,
+    "lang": "yo",
+    "text": "Kostomai ya kasuwa, lafiya lau, amaryar, wanan nawa i no dey use am play, very very fine, ba damuwa.",
+    "orig_text": "kostomai ya kasuwa, lafiya lau, amariya, wanan nawa i no dey use am play, very very fine, ba damuwa.",
+    "flag": ""
+  },
+  {
+    "id": 9,
+    "start": 68.24,
+    "end": 79.95,
+    "lang": "yo",
+    "text": "Kullum kana ce min baby, mu kawo mini malt a nan",
+    "orig_text": "kullun kana ce min baby, bring my malt here",
+    "flag": ""
+  },
+  {
+    "id": 10,
+    "start": 80.85,
+    "end": 88.75,
+    "lang": "yo",
+    "text": "Fatima karki damu, ni na sallameta komai da komai, kin gane koh, bari na gama shan malt din nan, sabida nace miki zan yi tafiya zuwa Jos.",
+    "orig_text": "fatima karki damu, ni na sallameta komai da komai, kin gane koh, bari na gama shan malt din nan, sabida nace miki zan yi tafiya zuwa jos.",
+    "flag": ""
+  },
+  {
+    "id": 11,
+    "start": 90.05,
+    "end": 92.61,
+    "lang": "yo",
+    "text": "hmm baɗai matan jos za su kwace mun kai ba!",
+    "orig_text": "hmm baɗai matan jos za su kwace mun kai ba!",
+    "flag": ""
+  },
+  {
+    "id": 12,
+    "start": 92.61,
+    "end": 100.17,
+    "lang": "yo",
+    "text": "karki damu kace amaryan aiki ne yana zuwa dani jos, sai munje in dawo zan sayar miki komai da komai, kinji ko?",
+    "orig_text": "karki damu kace amaryan aiki ne yana zuwa dani jos, sai munje in dawo zan sayar miki komai da komai, kinji ko?",
+    "flag": ""
+  },
+  {
+    "id": 13,
+    "start": 100.17,
+    "end": 100.81,
+    "lang": "yo",
+    "text": "da gaske.",
+    "orig_text": "da gaske.",
+    "flag": ""
+  },
+  {
+    "id": 14,
+    "start": 100.81,
+    "end": 101.45,
+    "lang": "yo",
+    "text": "da gaske.",
+    "orig_text": "da gaske.",
+    "flag": "repetitive"
+  },
+  {
+    "id": 15,
+    "start": 103.25,
+    "end": 111.15,
+    "lang": "yo",
+    "text": "kadda matan jis dai su kwace mun kai. a'a, ba damuwa ke kadai Neh, ke kadai ne a duniyar. in ba ke ba sai rijiya.",
+    "orig_text": "kadda matan jis dai su kwace mun kai. a'a, ba damuwa ke kadai neh, ke kadai ne a duniyar. in ba ke ba sai rijiya.",
+    "flag": ""
+  },
+  {
+    "id": 16,
+    "start": 112.55,
+    "end": 121.95,
+    "lang": "yo",
+    "text": "Jẹ́ kí n lọ, kí n padà wá, mo lọ síbẹ̀ nígbà kan.",
+    "orig_text": "Bari in je in dawo, in je can koh.",
+    "flag": ""
+  },
+  {
+    "id": 17,
+    "start": 122.65,
+    "end": 127.85,
+    "lang": "yo",
+    "text": "Ina godiya ga Allah da ka ba ni saurayi mai kyau kuma mai kudi.",
+    "orig_text": "Allah nawa na gode ka ban saurayi mai kyau kuma mai kudi.",
+    "flag": ""
+  }
+]
