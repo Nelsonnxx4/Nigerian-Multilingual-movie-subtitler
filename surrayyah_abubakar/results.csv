@@ -1,0 +1,20 @@
+stage,item,metric,value,note
+ASR,English,WER,40.6%,9 verified lines; 8 with at least one error
+ASR,English,CER,34.9%,9 verified lines
+ASR,Hausa,WER,94.0%,17 verified lines; 17 with at least one error
+ASR,Hausa,CER,67.7%,17 verified lines
+ASR,Hausa,WER without loop lines,64.6%,1 line(s) where the model repeated one word over and over (segment 9)
+ASR,Hausa,CER without loop lines,34.5%,
+ASR,Yoruba,WER / CER,not measured,"20 lines, none verified yet (needs a fluent reviewer)"
+Translation,English -> Hausa (english_skit1_en_to_ha_FIXED.json),chrF,40.0,9 lines vs Abdullahi's reference; 40.0 on the 9 lines that were actually translated
+Translation,English -> Hausa (english_skit1_en_to_ha_FIXED.json),failed lines,"0 untranslated, 0 repeated",out of 9 lines
+Translation,English -> Yoruba (english_skit1_en_to_yo_FIXED.json),chrF,no reference,no reference translation for this pair yet
+Translation,English -> Yoruba (english_skit1_en_to_yo_FIXED.json),failed lines,"0 untranslated, 0 repeated",out of 9 lines
+Translation,Hausa -> English (hausa_skit1_ha_to_en.json),chrF,30.9,17 lines vs Abdullahi's reference; 30.9 on the 17 lines that were actually translated
+Translation,Hausa -> English (hausa_skit1_ha_to_en.json),failed lines,"0 untranslated, 1 repeated",out of 17 lines
+Translation,Hausa -> English (hausa_skit1_ha_to_en_FIXED.json),chrF,36.2,17 lines vs Abdullahi's reference; 37.6 on the 16 lines that were actually translated
+Translation,Hausa -> English (hausa_skit1_ha_to_en_FIXED.json),failed lines,"1 untranslated, 1 repeated",out of 17 lines
+Translation,Yoruba -> English (yoruba_clip1_yo_to_en.json),chrF,no reference,no reference translation for this pair yet
+Translation,Yoruba -> English (yoruba_clip1_yo_to_en.json),failed lines,"0 untranslated, 0 repeated",out of 14 lines
+Translation,Yoruba -> English (yoruba_clip1_yo_to_en_FIXED.json),chrF,no reference,no reference translation for this pair yet
+Translation,Yoruba -> English (yoruba_clip1_yo_to_en_FIXED.json),failed lines,"0 untranslated, 0 repeated",out of 14 lines
